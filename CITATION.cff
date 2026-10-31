@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: click-outside-hook
+abstract: "React hook for outside mouse and touch interactions, with multiple refs, explicit portal exclusions, and configurable document listeners"
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/click-outside-hook
